@@ -1,85 +1,74 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Kithirajmal — Backend Developer. Engineering beyond the code." width="100%">
+<img src="assets/journey.svg" alt="Kithir Ajmal, Backend Developer. Engineering beyond the code. An animated request travels from a client through API Management, ASP.NET Core Minimal API, CQRS and EF Core to SQL Server, and a SignalR response returns." width="100%">
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<br>
 
-## Engineering Universe
+<img src="assets/ep-developer.svg" alt="GET /developer/kithirajmal, 200 OK" width="100%">
 
-<div align="center">
+```json
+{
+  "name": "Kithir Ajmal",
+  "role": "Backend Developer",
+  "tagline": "Engineering beyond the code."
+}
+```
 
-<img src="assets/universe.svg" alt="Technology map: .NET at the centre, connected to Clean Architecture, CQRS, Azure, SignalR, SQL Server and Redis." width="100%">
+<img src="assets/ep-stack.svg" alt="GET /stack, 200 OK" width="100%">
 
-</div>
+```json
+{
+  "backend": ["C#", "ASP.NET Core", ".NET Minimal APIs", "Entity Framework Core"],
+  "architecture": ["Clean Architecture", "CQRS", "REST APIs"],
+  "database": ["SQL Server", "Redis"],
+  "cloudAndCommunication": ["Microsoft Azure", "SignalR", "API Management"]
+}
+```
 
-| Domain | Tools and practices |
-|---|---|
-| **Backend** | C# · ASP.NET Core · .NET Minimal APIs · Entity Framework Core |
-| **Architecture** | Clean Architecture · CQRS · REST APIs |
-| **Database** | SQL Server · Redis |
-| **Cloud and communication** | Microsoft Azure · SignalR · API Management |
+<img src="assets/ep-projects.svg" alt="GET /projects, 200 OK" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+```json
+[
+  {
+    "name": "Planet SmartGate / VAT Refund Platform",
+    "contributions": [
+      "Backend API development",
+      "Session management",
+      "Kiosk integration",
+      "SignalR real-time communication",
+      "Azure deployment and APIM integration",
+      "Database design and integration",
+      "Authentication and validation flows"
+    ]
+  },
+  {
+    "name": "Electricity Billing System",
+    "contributions": [
+      "API development",
+      "Payment integration",
+      "Database integration"
+    ],
+    "technologies": ["C#", "ASP.NET Core", "SQL Server"]
+  }
+]
+```
 
-## Engineering Blueprint
+<img src="assets/ep-connect.svg" alt="POST /connect, 200 OK" width="100%">
 
-<div align="center">
-
-<img src="assets/blueprint.svg" alt="Reference backend architecture: a client calls API Management, which routes to ASP.NET Core Minimal API endpoints, which send commands and queries to CQRS handlers in the application layer, which use Entity Framework Core to reach SQL Server. Redis and a SignalR hub branch off the application layer, and SignalR pushes real-time updates back to the client. Clean Architecture dependencies point inward toward the domain." width="100%">
-
-</div>
-
-A generic reference for how I structure backend systems, not a diagram of any single project:
-
-- **Gateway:** API Management fronts the API and routes REST calls.
-- **Endpoints:** ASP.NET Core Minimal APIs stay thin and hand work to the application layer.
-- **CQRS:** commands and queries are handled separately.
-- **Data:** Entity Framework Core talks to SQL Server, with Redis alongside for in-memory data.
-- **Real-time:** SignalR pushes updates back to connected clients.
-- **Clean Architecture:** dependencies point inward, toward the domain.
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Featured Missions
-
-### Mission 01: Planet SmartGate / VAT Refund Platform
-
-<img src="assets/project-planet-smartgate.svg" alt="Planet SmartGate, VAT Refund Platform. Contributions: backend API development, session management, kiosk integration, SignalR real-time communication, Azure deployment and API Management integration, database design and integration, authentication and validation flows." width="100%">
-
-- Backend API development
-- Session management
-- Kiosk integration
-- SignalR real-time communication
-- Azure deployment and APIM integration
-- Database design and integration
-- Authentication and validation flows
-
-### Mission 02: Electricity Billing System
-
-<img src="assets/project-electricity-billing.svg" alt="Electricity Billing System. Contributions: API development, payment integration, database integration. Technologies: C#, ASP.NET Core, SQL Server." width="100%">
-
-- API development
-- Payment integration
-- Database integration
-
-**Technologies:** C# · ASP.NET Core · SQL Server
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<!-- PHASE 5 (optional): Activity -->
-
-## Connect
-
-<div align="center">
-
-<img src="assets/connect.svg" alt="Terminal-style panel: connect with Kithirajmal. Engineering beyond the code." width="100%">
-
-</div>
+```json
+{
+  "github": "https://github.com/Kithirajmal",
+  "linkedin": "<add-your-linkedin-url>",
+  "email": "<add-your-email>"
+}
+```
 
 - **GitHub:** [github.com/Kithirajmal](https://github.com/Kithirajmal)
 - **LinkedIn:** _add your profile link_
 - **Email:** _add your email address_
 
-<!-- Replace the two placeholders above with real links, for example: [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+<!-- Replace the placeholders in the JSON block and the two lines above, for example: [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+
+<img src="assets/footer.svg" alt="HTTP/1.1 200 OK. Engineering beyond the code." width="100%">

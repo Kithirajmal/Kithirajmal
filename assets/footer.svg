@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" role="img" aria-label="HTTP/1.1 200 OK. Engineering beyond the code.">
+  <defs>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="14" fill="#0b1226"/>
+  <rect x="0.5" y="0.5" width="1199" height="89" rx="14" fill="none" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <rect x="28" y="82" width="1144" height="3" rx="1.5" fill="url(#ac)" fill-opacity="0.7"/>
+  <text x="32" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#94a3b8">HTTP/1.1 <tspan fill="#22d3ee" font-weight="700">200 OK</tspan></text>
+  <text x="1168" y="52" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-style="italic" fill="#cbd5e1">Engineering beyond the code.</text>
+</svg>
