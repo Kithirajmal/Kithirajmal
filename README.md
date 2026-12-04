@@ -1,12 +1,20 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Kithiraj — Backend Developer. Engineering beyond the code." width="100%">
+<img src="assets/hero.svg" alt="Kithirajmal — Backend Developer. Engineering beyond the code." width="100%">
 
 </div>
 
 <br>
 
-I'm **Kithiraj**, a backend developer building APIs and real-time systems on the .NET stack, with a focus on clean structure, dependable data flow and cloud deployment.
+I'm **Kithirajmal**, a backend developer building APIs and real-time systems on the .NET stack, with a focus on clean structure, dependable data flow and cloud deployment.
+
+```text
+$ kithirajmal --focus
+> APIs         ASP.NET Core · Minimal APIs · REST
+> Real-time    SignalR
+> Data         SQL Server · Redis · EF Core
+> Cloud        Azure · API Management
+```
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -78,7 +86,7 @@ A generic reference for how I structure backend systems, not a diagram of any si
 
 <div align="center">
 
-<img src="assets/connect.svg" alt="Terminal-style panel: connect with Kithiraj. Engineering beyond the code." width="100%">
+<img src="assets/connect.svg" alt="Terminal-style panel: connect with Kithirajmal. Engineering beyond the code." width="100%">
 
 </div>
 

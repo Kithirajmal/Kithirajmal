@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
-  <title id="t">Kithiraj — Backend Developer</title>
-  <desc id="d">Header banner: the name Kithiraj, role Backend Developer, and the tagline Engineering beyond the code, over a dark engineering blueprint with cyan and violet orbital graphics.</desc>
+  <title id="t">Kithirajmal — Backend Developer</title>
+  <desc id="d">Header banner: the name Kithirajmal, role Backend Developer, and the tagline Engineering beyond the code, over a dark engineering blueprint with cyan and violet orbital graphics.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070b18"/>
@@ -56,14 +56,14 @@
     <circle cx="68" cy="57" r="5" fill="#8b5cf6"/>
     <circle cx="86" cy="57" r="5" fill="#22d3ee" fill-opacity="0.7"/>
     <circle cx="104" cy="57" r="5" fill="#64748b"/>
-    <text x="128" y="62" font-size="14" fill="#94a3b8">kithiraj@backend:~$ <tspan fill="#22d3ee">whoami</tspan></text>
-    <rect x="352" y="49" width="9" height="17" fill="#22d3ee">
+    <text x="128" y="62" font-size="14" fill="#94a3b8">kithirajmal@backend:~$ <tspan fill="#22d3ee">whoami</tspan></text>
+    <rect x="358" y="49" width="9" height="17" fill="#22d3ee">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   <!-- identity -->
-  <text x="48" y="178" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="3" fill="#f1f5f9">KITHIRAJ</text>
+  <text x="48" y="178" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="2" fill="#f1f5f9">KITHIRAJMAL</text>
   <rect x="50" y="198" width="140" height="4" rx="2" fill="url(#ac)"/>
   <text x="48" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" letter-spacing="6" fill="#22d3ee">BACKEND DEVELOPER</text>
   <text x="48" y="300" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-style="italic" fill="#cbd5e1">Engineering beyond the code.</text>
