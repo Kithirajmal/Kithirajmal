@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+  <title id="t">Mission 01 — Planet SmartGate, VAT Refund Platform</title>
+  <desc id="d">Contribution map. Backend API development at the centre, connected to kiosk integration through SignalR real-time communication, to Azure deployment and API Management integration, and to database design and integration. Session management and authentication and validation flows attach to the backend API.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#0f1838"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-opacity="0.06"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#22d3ee"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="18" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.35"/>
+
+  <text x="40" y="52" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="3" fill="#22d3ee">MISSION 01</text>
+  <text x="40" y="104" font-family="Segoe UI,system-ui,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#f1f5f9">Planet SmartGate</text>
+  <text x="40" y="138" font-family="Segoe UI,system-ui,Helvetica,Arial,sans-serif" font-size="22" fill="#cbd5e1">VAT Refund Platform</text>
+  <rect x="42" y="152" width="90" height="3" rx="1.5" fill="url(#ac)"/>
+
+  <!-- links -->
+  <g fill="none" stroke-width="2">
+    <path d="M322 330H468" stroke="#22d3ee" marker-start="url(#a)" marker-end="url(#a)"/>
+    <path d="M730 310 900 250" stroke="#22d3ee" marker-end="url(#a)"/>
+    <path d="M730 350 900 410" stroke="#22d3ee" marker-end="url(#a)"/>
+    <path d="M600 235V270" stroke="#8b5cf6"/>
+    <path d="M600 390V425" stroke="#8b5cf6"/>
+  </g>
+  <rect x="338" y="292" width="116" height="26" rx="13" fill="#0b1226" stroke="#22d3ee" stroke-opacity="0.7"/>
+  <text x="396" y="310" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#22d3ee">SignalR</text>
+  <text x="396" y="350" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#94a3b8">REAL-TIME</text>
+
+  <g font-family="Segoe UI,system-ui,Helvetica,Arial,sans-serif" text-anchor="middle">
+    <rect x="120" y="285" width="202" height="90" rx="14" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="221" y="324" font-size="21" font-weight="700" fill="#f1f5f9">Kiosk</text>
+    <text x="221" y="350" font-size="14" fill="#94a3b8">integration</text>
+
+    <rect x="470" y="270" width="260" height="120" rx="16" fill="#0f1730" stroke="url(#ac)" stroke-width="2.5"/>
+    <text x="600" y="322" font-size="26" font-weight="800" fill="#f1f5f9">Backend API</text>
+    <text x="600" y="352" font-size="15" fill="#94a3b8">development</text>
+
+    <rect x="490" y="195" width="220" height="40" rx="20" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="600" y="221" font-size="15" font-weight="600" fill="#e2e8f0">Session management</text>
+    <rect x="470" y="425" width="260" height="40" rx="20" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="600" y="451" font-size="15" font-weight="600" fill="#e2e8f0">Authentication &amp; validation</text>
+
+    <rect x="900" y="195" width="260" height="90" rx="14" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="1030" y="232" font-size="21" font-weight="700" fill="#f1f5f9">Azure deployment</text>
+    <text x="1030" y="259" font-size="14" fill="#94a3b8">API Management integration</text>
+
+    <rect x="900" y="375" width="260" height="90" rx="14" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="1030" y="412" font-size="21" font-weight="700" fill="#f1f5f9">Database</text>
+    <text x="1030" y="439" font-size="14" fill="#94a3b8">design &amp; integration</text>
+  </g>
+  <text x="40" y="490" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#64748b">CONTRIBUTION MAP · BACKEND</text>
+</svg>
