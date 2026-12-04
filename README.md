@@ -8,6 +8,8 @@
 
 <img src="assets/mission-electricity-billing.svg" alt="Mission 02, Electricity Billing System. Contributions: API development, payment integration, database integration. Technologies: C#, ASP.NET Core, SQL Server." width="100%">
 
+<img src="assets/activity.svg" alt="Build history: contribution heatmap for the last 12 months, refreshed daily from public GitHub activity." width="100%">
+
 <a href="https://github.com/Kithirajmal"><img src="assets/connect-github.svg" alt="GitHub: github.com/Kithirajmal" width="32%"></a>
 <img src="assets/connect-linkedin.svg" alt="LinkedIn: add your profile link" width="32%">
 <img src="assets/connect-email.svg" alt="Email: add your email address" width="32%">
