@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+  <title id="t">Engineering Blueprint — backend request flow</title>
+  <desc id="d">Architecture diagram. A client sends a REST request through API Management to ASP.NET Core Minimal API endpoints, which call CQRS handlers in the application layer, which use Entity Framework Core in the infrastructure layer to reach SQL Server. Redis and a SignalR hub branch off the application layer; SignalR pushes real-time updates back to the client. A lower strip shows Clean Architecture dependencies pointing inward toward the domain.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#0f1838"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#22d3ee" stroke-opacity="0.06"/>
+    </pattern>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#22d3ee"/>
+    </marker>
+    <marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#8b5cf6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="600" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="599" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.35"/>
+
+  <!-- Azure boundary -->
+  <rect x="255" y="80" width="470" height="150" rx="14" fill="#22d3ee" fill-opacity="0.04" stroke="#22d3ee" stroke-opacity="0.5" stroke-dasharray="6 6"/>
+  <text x="271" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#22d3ee">MICROSOFT AZURE</text>
+
+  <g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" text-anchor="middle">
+    <!-- row 1 -->
+    <rect x="40" y="120" width="190" height="90" rx="12" fill="#0b1226" stroke="#64748b"/>
+    <text x="135" y="158" font-size="18" font-weight="700" fill="#f1f5f9">Client</text>
+    <text x="135" y="182" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">APP · KIOSK</text>
+
+    <rect x="275" y="120" width="190" height="90" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="370" y="158" font-size="18" font-weight="700" fill="#f1f5f9">API Management</text>
+    <text x="370" y="182" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">GATEWAY</text>
+
+    <rect x="510" y="120" width="190" height="90" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="605" y="158" font-size="18" font-weight="700" fill="#f1f5f9">Minimal API</text>
+    <text x="605" y="182" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ASP.NET CORE · REST</text>
+
+    <rect x="745" y="120" width="190" height="90" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="840" y="158" font-size="18" font-weight="700" fill="#f1f5f9">CQRS Handlers</text>
+    <text x="840" y="182" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">APPLICATION LAYER</text>
+
+    <rect x="980" y="120" width="190" height="90" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="1075" y="158" font-size="18" font-weight="700" fill="#f1f5f9">EF Core</text>
+    <text x="1075" y="182" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">INFRASTRUCTURE</text>
+
+    <!-- row 2 -->
+    <rect x="510" y="310" width="190" height="80" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="605" y="345" font-size="18" font-weight="700" fill="#f1f5f9">SignalR Hub</text>
+    <text x="605" y="368" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">REAL-TIME PUSH</text>
+
+    <rect x="745" y="310" width="190" height="80" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="840" y="345" font-size="18" font-weight="700" fill="#f1f5f9">Redis</text>
+    <text x="840" y="368" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">IN-MEMORY DATA</text>
+
+    <rect x="980" y="310" width="190" height="80" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+    <text x="1075" y="345" font-size="18" font-weight="700" fill="#f1f5f9">SQL Server</text>
+    <text x="1075" y="368" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">RELATIONAL DATA</text>
+  </g>
+
+  <!-- flow arrows -->
+  <g fill="none" stroke-width="2">
+    <path d="M230 165H273" stroke="#22d3ee" marker-end="url(#ar)"/>
+    <path d="M465 165H508" stroke="#22d3ee" marker-end="url(#ar)"/>
+    <path d="M700 165H743" stroke="#22d3ee" marker-end="url(#ar)"/>
+    <path d="M935 165H978" stroke="#8b5cf6" marker-end="url(#av)"/>
+    <path d="M1075 210V308" stroke="#8b5cf6" marker-end="url(#av)"/>
+    <path d="M840 210V308" stroke="#8b5cf6" stroke-dasharray="6 5" marker-end="url(#av)"/>
+    <path d="M790 210 700 350" stroke="#22d3ee" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+    <path d="M510 350H135V212" stroke="#22d3ee" stroke-dasharray="3 6" marker-end="url(#ar)"/>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#94a3b8" text-anchor="middle">
+    <text x="252" y="156" fill="#22d3ee">HTTPS</text>
+    <text x="487" y="156" fill="#22d3ee">ROUTE</text>
+    <text x="722" y="156" fill="#22d3ee">SEND</text>
+    <text x="957" y="156" fill="#8b5cf6">DATA</text>
+    <text x="1100" y="265" text-anchor="start" fill="#8b5cf6">QUERY / SAVE</text>
+    <text x="864" y="265" text-anchor="start" fill="#8b5cf6">CACHE</text>
+    <text x="320" y="342" fill="#22d3ee">REAL-TIME UPDATES</text>
+  </g>
+
+  <!-- clean architecture strip -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="40" y="450" text-anchor="start" font-size="11" fill="#22d3ee" fill-opacity="0.8">CLEAN ARCHITECTURE — DEPENDENCIES POINT INWARD</text>
+    <rect x="40" y="466" width="320" height="84" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="200" y="500" font-size="16" font-weight="700" fill="#f1f5f9" font-family="'Segoe UI',system-ui,sans-serif">Domain</text>
+    <text x="200" y="524" font-size="11" fill="#94a3b8">ENTITIES · RULES</text>
+
+    <rect x="440" y="466" width="320" height="84" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="600" y="500" font-size="16" font-weight="700" fill="#f1f5f9" font-family="'Segoe UI',system-ui,sans-serif">Application</text>
+    <text x="600" y="524" font-size="11" fill="#94a3b8">USE CASES · CQRS</text>
+
+    <rect x="840" y="466" width="320" height="84" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+    <text x="1000" y="500" font-size="16" font-weight="700" fill="#f1f5f9" font-family="'Segoe UI',system-ui,sans-serif">Infrastructure · API</text>
+    <text x="1000" y="524" font-size="11" fill="#94a3b8">EF CORE · ENDPOINTS</text>
+  </g>
+  <g fill="none" stroke="#8b5cf6" stroke-width="2">
+    <path d="M840 508H762" marker-end="url(#av)"/>
+    <path d="M440 508H362" marker-end="url(#av)"/>
+  </g>
+
+  <text x="32" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#22d3ee" fill-opacity="0.7">FIG. 03 — ENGINEERING BLUEPRINT · REQUEST FLOW</text>
+  <text x="1168" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748b">GENERIC REFERENCE ARCHITECTURE</text>
+</svg>

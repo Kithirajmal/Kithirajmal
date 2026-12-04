@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Mission 01 — Planet SmartGate / VAT Refund Platform</title>
+  <desc id="d">Project card. Contributions: backend API development, session management, kiosk integration, SignalR real-time communication, Azure deployment and API Management integration, database design and integration, authentication and validation flows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#0f1838"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#22d3ee" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <rect x="0" y="0" width="8" height="340" rx="4" fill="url(#ac)"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="48" y="52" font-size="13" letter-spacing="3" fill="#22d3ee">MISSION 01</text>
+    <text x="48" y="300" font-size="12" fill="#64748b">ROLE: BACKEND</text>
+  </g>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+    <text x="48" y="110" font-size="40" font-weight="800" fill="#f1f5f9">Planet SmartGate</text>
+    <text x="48" y="152" font-size="22" fill="#cbd5e1">VAT Refund Platform</text>
+  </g>
+  <rect x="48" y="172" width="90" height="3" rx="1.5" fill="url(#ac)"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94a3b8">
+    <text x="48" y="208">SignalR · Azure · APIM</text>
+    <text x="48" y="228">Session · Kiosk · Auth</text>
+  </g>
+
+  <!-- contribution chips -->
+  <g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#e2e8f0">
+    <g stroke="#22d3ee" stroke-opacity="0.6" fill="#0b1226">
+      <rect x="470" y="40" width="330" height="52" rx="10"/>
+      <rect x="470" y="108" width="330" height="52" rx="10"/>
+      <rect x="470" y="176" width="330" height="52" rx="10"/>
+      <rect x="470" y="244" width="330" height="52" rx="10"/>
+    </g>
+    <g stroke="#8b5cf6" stroke-opacity="0.7" fill="#0b1226">
+      <rect x="820" y="40" width="330" height="52" rx="10"/>
+      <rect x="820" y="108" width="330" height="52" rx="10"/>
+      <rect x="820" y="176" width="330" height="52" rx="10"/>
+    </g>
+    <g fill="#22d3ee">
+      <circle cx="492" cy="66" r="4"/><circle cx="492" cy="134" r="4"/><circle cx="492" cy="202" r="4"/><circle cx="492" cy="270" r="4"/>
+    </g>
+    <g fill="#8b5cf6">
+      <circle cx="842" cy="66" r="4"/><circle cx="842" cy="134" r="4"/><circle cx="842" cy="202" r="4"/>
+    </g>
+    <text x="508" y="72">Backend API development</text>
+    <text x="508" y="140">Session management</text>
+    <text x="508" y="208">Kiosk integration</text>
+    <text x="508" y="276">SignalR real-time communication</text>
+    <text x="858" y="72">Azure deployment &amp; APIM</text>
+    <text x="858" y="140">Database design &amp; integration</text>
+    <text x="858" y="208">Authentication &amp; validation</text>
+  </g>
+  <!-- decorative signal arc in the empty slot -->
+  <g transform="translate(985 298)" fill="none" stroke="#22d3ee" stroke-linecap="round">
+    <path d="M-24 0a24 24 0 0 1 48 0" stroke-opacity="0.9" stroke-width="2"/>
+    <path d="M-44 0a44 44 0 0 1 88 0" stroke-opacity="0.5" stroke-width="2"/>
+    <circle r="5" fill="#22d3ee" stroke="none"/>
+  </g>
+</svg>

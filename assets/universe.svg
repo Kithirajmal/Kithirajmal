@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Engineering Universe</title>
+  <desc id="d">Technology map with .NET at the centre, connected to Clean Architecture, CQRS, Azure, SignalR, SQL Server and Redis. Additional links join CQRS to SQL Server, SignalR to Azure, and SQL Server to Redis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#0f1838"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="640" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="640" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="639" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.35"/>
+
+  <!-- orbits -->
+  <ellipse cx="600" cy="320" rx="520" ry="270" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-dasharray="4 8"/>
+  <ellipse cx="600" cy="320" rx="330" ry="170" fill="none" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <circle cx="600" cy="320" r="220" fill="url(#glow)"/>
+
+  <!-- cross links -->
+  <g stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 6" fill="none">
+    <path d="M780 110 Q640 330 300 520"/>
+    <path d="M900 520Q1010 440 1000 300"/>
+    <path d="M300 520Q190 430 200 300"/>
+    <path d="M420 110 780 110"/>
+  </g>
+
+  <!-- spokes -->
+  <g stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.5">
+    <path d="M600 320 420 110"/>
+    <path d="M600 320 780 110"/>
+    <path d="M600 320 1000 300"/>
+    <path d="M600 320 900 520"/>
+    <path d="M600 320 300 520"/>
+    <path d="M600 320 200 300"/>
+  </g>
+
+  <!-- core -->
+  <g>
+    <circle cx="600" cy="320" r="92" fill="#0b1226" stroke="url(#ac)" stroke-width="3"/>
+    <circle cx="600" cy="320" r="76" fill="none" stroke="#22d3ee" stroke-opacity="0.4" stroke-dasharray="2 6"/>
+    <text x="600" y="328" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#f1f5f9">.NET</text>
+    <text x="600" y="354" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#22d3ee">C# · ASP.NET CORE</text>
+  </g>
+
+  <!-- nodes -->
+  <g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" text-anchor="middle">
+    <g>
+      <rect x="325" y="82" width="190" height="56" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+      <text x="420" y="107" font-size="17" font-weight="700" fill="#f1f5f9">Clean Architecture</text>
+      <text x="420" y="126" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAYERED DESIGN</text>
+    </g>
+    <g>
+      <rect x="685" y="82" width="190" height="56" rx="12" fill="#0b1226" stroke="#8b5cf6"/>
+      <text x="780" y="107" font-size="17" font-weight="700" fill="#f1f5f9">CQRS</text>
+      <text x="780" y="126" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">COMMANDS · QUERIES</text>
+    </g>
+    <g>
+      <rect x="905" y="272" width="190" height="56" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+      <text x="1000" y="297" font-size="17" font-weight="700" fill="#f1f5f9">Microsoft Azure</text>
+      <text x="1000" y="316" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">CLOUD · APIM</text>
+    </g>
+    <g>
+      <rect x="805" y="492" width="190" height="56" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+      <text x="900" y="517" font-size="17" font-weight="700" fill="#f1f5f9">SignalR</text>
+      <text x="900" y="536" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">REAL-TIME</text>
+    </g>
+    <g>
+      <rect x="205" y="492" width="190" height="56" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+      <text x="300" y="517" font-size="17" font-weight="700" fill="#f1f5f9">SQL Server</text>
+      <text x="300" y="536" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">RELATIONAL DATA</text>
+    </g>
+    <g>
+      <rect x="105" y="272" width="190" height="56" rx="12" fill="#0b1226" stroke="#22d3ee"/>
+      <text x="200" y="297" font-size="17" font-weight="700" fill="#f1f5f9">Redis</text>
+      <text x="200" y="316" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">IN-MEMORY DATA</text>
+    </g>
+  </g>
+
+  <!-- orbiting markers -->
+  <circle r="6" fill="#8b5cf6">
+    <animateMotion dur="40s" repeatCount="indefinite" path="M270 320a330 170 0 1 0 660 0a330 170 0 1 0-660 0"/>
+  </circle>
+  <circle r="4" fill="#22d3ee">
+    <animateMotion dur="40s" begin="-20s" repeatCount="indefinite" path="M270 320a330 170 0 1 0 660 0a330 170 0 1 0-660 0"/>
+  </circle>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748b">
+    <text x="32" y="36" fill="#22d3ee" fill-opacity="0.7">FIG. 02 — ENGINEERING UNIVERSE</text>
+    <text x="1168" y="36" text-anchor="end">SOLID LINE = CORE DEPENDENCY</text>
+    <text x="1168" y="54" text-anchor="end">DASHED = INTEGRATION</text>
+  </g>
+</svg>
