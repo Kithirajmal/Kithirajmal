@@ -4,18 +4,6 @@
 
 </div>
 
-<br>
-
-I'm **Kithirajmal**, a backend developer building APIs and real-time systems on the .NET stack, with a focus on clean structure, dependable data flow and cloud deployment.
-
-```text
-$ kithirajmal --focus
-> APIs         ASP.NET Core · Minimal APIs · REST
-> Real-time    SignalR
-> Data         SQL Server · Redis · EF Core
-> Cloud        Azure · API Management
-```
-
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## Engineering Universe
